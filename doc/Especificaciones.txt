@@ -1,0 +1,7 @@
+Que necesita el asistente virtual:
+(Simple Asistente virtual)
+
+1 - La capacidad de escuchar y mantenerse a la escuchar
+2 - Modelo del lenguaje en Chatgpt
+3 - EvenLabs para una voz bonita
+4 - Actions (acciones programables desde el sistema) 
